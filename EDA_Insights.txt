@@ -1,0 +1,16 @@
+# Titanic Dataset – Exploratory Data Analysis (EDA) Insights
+
+1. **Survival Count:** The number of passengers who did not survive was higher than the number of passengers who survived.
+
+2. **Passenger Class:** Most passengers belonged to Third Class (Pclass 3).
+
+3. **Survival by Gender:** Female passengers had a higher survival rate than male passengers.
+
+4. **Age Distribution:** Most passengers were young adults.
+
+5. **Fare Distribution:** Most passengers paid lower fares, while a few passengers paid very high fares.
+
+6. **Correlation Analysis:** Passenger class and fare showed relationships with survival. Higher-class passengers generally had better chances of survival.
+
+## Conclusion
+The analysis shows that gender, passenger class, age, and fare were useful factors for understanding survival patterns in the Titanic dataset.
